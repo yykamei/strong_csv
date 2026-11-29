@@ -14,5 +14,7 @@ gems:
   - name: time
   - name: strong_csv
     ignore: true
+  - name: irb
+    ignore: true
   - name: rbs
     ignore: true
