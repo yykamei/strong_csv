@@ -35,6 +35,9 @@ jobs:
 
       - run: bundle exec rake test
 
+      - name: Boot the development console
+        run: printf 'exit\n' | bundle exec bin/console
+
   lint:
     runs-on: ubuntu-latest
     permissions:
