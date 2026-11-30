@@ -92,8 +92,8 @@ strong_csv = StrongCSV.new do
 end
 
 data = <<~CSV
-  stock,tax_rate,name,active,status,priority,size,url,price
-  12,0.8,special item,True,4,20,M,https://example.com,PRICE
+  stock,tax_rate,name,description,active,started_at,status,priority,size,url,price,user_id
+  12,0.8,special item,,True,,4,20,M,https://example.com,PRICE,
 CSV
 
 strong_csv.parse(data, field_size_limit: 2048) do |row|
