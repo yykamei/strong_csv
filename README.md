@@ -36,6 +36,10 @@ Or install it yourself as:
 gem install strong_csv
 ```
 
+## Supported Ruby versions
+
+strong_csv supports Ruby 2.5 and later. CI tests Ruby 2.5 through 4.1.
+
 ## Usage
 
 The most important APIs of strong_csv are `StrongCSV.new` and `StrongCSV#parse`.
